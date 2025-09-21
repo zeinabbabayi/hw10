@@ -1,0 +1,109 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-size: cover;
+  position: relative;
+  overflow: hidden; /* To prevent scrollbars from background image */
+}
+
+.background-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6); /* Darker overlay for better contrast */
+  z-index: 1;
+}
+
+.signup-container {
+  background-color: rgba(
+    34,
+    34,
+    34,
+    0.95
+  ); /* Darker, slightly transparent background for the form */
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.7);
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+  z-index: 2; /* Ensure the form is above the overlay */
+}
+
+h2 {
+  color: #a0a0ff; /* Light purple color for the title */
+  margin-bottom: 30px;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group input,
+.input-group select {
+  width: calc(100% - 24px); /* Adjusting for padding */
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  background-color: #fff; /* White background for input fields */
+  color: #333;
+  font-size: 16px;
+  outline: none;
+}
+
+.input-group input::placeholder {
+  color: #888;
+}
+
+.input-group select {
+  appearance: none; /* Remove default select arrow */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23000%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13.2-6.4H18.4c-6.2%200-12.2%203.1-15.9%208.5-3.6%205.4-3.6%2012.3%200%2017.7l128.8%20140.2c3.7%204%209.6%206.1%2015.7%206.1s12-2.1%2015.7-6.1l128.8-140.2c3.6-5.4%203.6-12.3%200-17.7z%22%2F%3E%3C%2Fsvg%3E"); /* Custom arrow */
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 10px;
+  cursor: pointer;
+}
+
+button[type="button"] {
+  background-color: #6a5acd; /* Medium Slate Blue */
+  color: white;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 100%;
+  margin-top: 10px;
+}
+
+button[type="button"]:hover {
+  background-color: #5544b3; /* Slightly darker on hover */
+}
+
+.login-link {
+  color: #ccc;
+  margin-top: 25px;
+  font-size: 15px;
+}
+
+.login-link a {
+  color: #a0a0ff; /* Light purple for the link */
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}

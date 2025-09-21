@@ -1,0 +1,37 @@
+[
+    {
+        "firsname": "john",
+        "lastname": "smith",
+        "username": "john_smith",
+        "password": "user1234",
+        "gender": "male"
+    },
+    {
+        "firstname": "zahra",
+        "lastname": "alimohamadi",
+        "username": "alimohamadi",
+        "password": "123321",
+        "gender": "male"
+    },
+    {
+        "firstname": "زینب",
+        "lastname": "alimohamadi",
+        "username": "zeinabamadi",
+        "password": "123321",
+        "gender": "fmale"
+    },
+    {
+        "firstname": "زینب",
+        "lastname": "alimohamadi",
+        "username": "inabamadi",
+        "password": "123321",
+        "gender": ""
+    },
+    {
+        "firstname": "زینب",
+        "lastname": "alimohamadi",
+        "username": "",
+        "password": "123321",
+        "gender": ""
+    }
+]

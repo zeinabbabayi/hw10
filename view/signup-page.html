@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up Form</title>
+    <link rel="stylesheet" href="/auth/signup.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="background-overlay"></div>
+    <div class="signup-container">
+      <h2>Sign up Form</h2>
+      <form>
+        <div class="input-group">
+          <input type="text" placeholder="Firstname" id="firstname" required />
+        </div>
+        <div class="input-group">
+          <input type="text" placeholder="Lastname" id="lastname" required />
+        </div>
+
+        <div class="input-group">
+          <input
+            type="password"
+            placeholder="Password"
+            id="password"
+            required
+          />
+        </div>
+        <div class="input-group">
+          <input type="text" placeholder="username" id="username" required />
+        </div>
+        <div class="input-group">
+          <input type="text" placeholder="gender" id="gender" required />
+        </div>
+        <button type="button" id="signup-button" class="signup-button">
+          Signup
+        </button>
+        <p class="login-link">Already Have An Account?</p>
+      </form>
+    </div>
+    <script src="/signup.js"></script>
+  </body>
+</html>
